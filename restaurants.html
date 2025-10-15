@@ -1,0 +1,129 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Restaurants</title>
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+  <!-- Navbar -->
+  <header class="navbar">
+    <div class="logo">FoodShare</div>
+    <nav>
+      <a href="index.html">Home</a>
+      <a href="restaurants.html" class="active">Restaurants</a>
+      <a href="login.html">Login</a>
+    </nav>
+  </header>
+
+  <!-- Controls -->
+  <section class="controls">
+    <input type="text" id="searchInput" placeholder="🔎 Search restaurant...">
+    <select id="sortSelect">
+      <option value="default">Sort By</option>
+      <option value="name">Name (A–Z)</option>
+    </select>
+  </section>
+
+  <!-- Restaurant List -->
+  <section class="features" id="restaurantList">
+    <div class="card restaurant" data-name="Foodie Hub">
+      <img src="images/restaurant1.jpg" alt="Foodie Hub">
+      <h2>Foodie Hub</h2>
+      <p>Delicious meals available at low cost. 🍲</p>
+    </div>
+
+    <div class="card restaurant" data-name="Spicy Bites">
+      <img src="images/restaurant2.jpg" alt="Spicy Bites">
+      <h2>Spicy Bites</h2>
+      <p>Leftover food packages starting at just ₹50. 🌶️</p>
+    </div>
+
+    <div class="card restaurant" data-name="Green Leaf">
+      <img src="images/restaurant3.jpg" alt="Green Leaf">
+      <h2>Green Leaf</h2>
+      <p>Healthy and fresh meals for everyone. 🥗</p>
+    </div>
+  </section>
+
+  <!-- Modal -->
+  <div id="restaurantModal" class="modal">
+    <div class="modal-content">
+      <span class="close">&times;</span>
+      <h2 id="resName"></h2>
+      <div id="resDetails"></div>
+    </div>
+  </div>
+
+  <script src="script.js"></script>
+  <!-- Top Bar -->
+<header class="topbar">
+  <div class="location">
+    <span class="home-icon">🏠</span>
+    <span class="home-text">Home</span>
+    <span class="dropdown">▼</span>
+    <p class="address">Mahanadu 5 Th Line, Mahanadu...</p>
+  </div>
+  <div class="account-section">
+    <button class="account-btn">👤</button>
+  </div>
+</header>
+
+<!-- Search Bar -->
+<div class="search-container">
+  <input type="text" id="searchBox" placeholder="Search for 'High Protein'">
+  <button class="voice-btn">🎤</button>
+  <div class="veg-toggle">
+    <label for="vegSwitch">VEG</label>
+    <input type="checkbox" id="vegSwitch">
+  </div>
+</div>
+ <nav>
+      <a href="index.html">🏠 Home</a>
+      <a href="food.html">🍔 Food</a>
+      <a href="cart.html">🛒 Cart</a>
+    </nav>
+  </header>
+
+  <div class="restaurant-list">
+    <div class="restaurant-card" onclick="openMenu('Pizza Palace')">
+      <img src="images/pizza-restaurant.jpg" alt="Pizza Palace">
+      <h2>Pizza Palace</h2>
+      <p>Italian • ★★★★☆</p>
+    </div>
+
+    <div class="restaurant-card" onclick="openMenu('Burger Hub')">
+      <img src="images/burger-restaurant.jpg" alt="Burger Hub">
+      <h2>Burger Hub</h2>
+      <p>Fast Food • ★★★★☆</p>
+    </div>
+
+    <div class="restaurant-card" onclick="openMenu('Spicy Biryani')">
+      <img src="images/biryani-restaurant.jpg" alt="Spicy Biryani">
+      <h2>Spicy Biryani</h2>
+      <p>Indian • ★★★★★</p>
+    </div>
+  </div>
+<header>
+  <h1>🍽 Restaurants</h1>
+  <nav>
+    <a href="index.html">🏠 Home</a>
+    <a href="cart.html">🛒 Cart</a>
+  </nav>
+</header>
+
+<!-- Search and Filter -->
+<div class="filter-bar">
+  <input type="text" id="restaurantSearch" placeholder="Search restaurants...">
+  <select id="ratingFilter">
+    <option value="all">All Ratings</option>
+    <option value="5">★★★★★</option>
+    <option value="4">★★★★☆ & Up</option>
+    <option value="3">★★★☆☆ & Up</option>
+  </select>
+</div>
+
+<div id="restaurantList" class="restaurant-list"></div>
+</body>
+</html>
